@@ -11,6 +11,7 @@
 | [0136-single-number](https://github.com/Ranjana0707/leetcode/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/Ranjana0707/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Ranjana0707/leetcode/tree/main/0268-missing-number/) | Easy |
+| [1472-design-browser-history](https://github.com/Ranjana0707/leetcode/tree/main/1472-design-browser-history/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/Ranjana0707/leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -72,6 +73,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1472-design-browser-history](https://github.com/Ranjana0707/leetcode/tree/main/1472-design-browser-history/) | Medium |
 | [1603-design-parking-system](https://github.com/Ranjana0707/leetcode/tree/main/1603-design-parking-system/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -85,4 +87,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/Ranjana0707/leetcode/tree/main/0509-fibonacci-number/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/Ranjana0707/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/Ranjana0707/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/Ranjana0707/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/Ranjana0707/leetcode/tree/main/1472-design-browser-history/) | Medium |
 <!---LeetCode Topics End-->
